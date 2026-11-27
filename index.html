@@ -10,13 +10,13 @@
     body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); }
     main { width:min(1100px,calc(100% - 32px)); margin:auto; padding:48px 0; }
     h1 { margin:0 0 8px; font-size:clamp(2rem,6vw,4rem); }
-    .intro { margin:0 0 32px; color:var(--muted); }
+    .intro { max-width:750px; margin:0 0 32px; color:var(--muted); line-height:1.7; }
     .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; }
     article { overflow:hidden; border-radius:18px; background:var(--card); border:1px solid #303742; }
     article img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; background:#e7eaee; }
     .content { padding:20px; }
     h2 { margin:0 0 8px; }
-    p { color:var(--muted); }
+    p { color:var(--muted); line-height:1.6; }
     a { display:inline-block; margin-top:8px; color:#64b5f6; font-weight:700; text-decoration:none; }
     a:hover { text-decoration:underline; }
   </style>
@@ -24,13 +24,13 @@
 <body>
   <main>
     <h1>VTT Tout-Terrain</h1>
-    <p class="intro">Galerie visuelle des univers Lapierre et Canyon.</p>
+    <p class="intro">Les vélos tout-terrain, ou VTT, sont conçus pour rouler hors route sur des chemins, des sentiers escarpés et des parcours techniques. Ils se distinguent par leurs pneus larges, leurs suspensions efficaces et leur géométrie stable. Lapierre privilégie des modèles sportifs et polyvalents, tandis que Canyon propose des machines adaptées à chaque pratique, du trail dynamique à l'enduro exigeant.</p>
     <section class="gallery" aria-label="Galerie de VTT">
       <article>
         <img src="images/lapierre.svg" alt="Illustration du VTT Lapierre Spicy" width="800" height="500">
         <div class="content">
           <h2>Lapierre Spicy</h2>
-          <p>Enduro tout-suspendu et usage montagne exigeant.</p>
+          <p>Le Spicy est un VTT d'enduro tout-suspendu qui associe un cadre performant à une suspension généreuse. Il est conçu pour descendre rapidement les pistes techniques tout en conservant une bonne capacité de remontée.</p>
           <a href="https://www.lapierrebikes.com/en-int/collections/spicy" target="_blank" rel="noopener noreferrer">Voir Lapierre Spicy ↗</a>
         </div>
       </article>
@@ -38,7 +38,7 @@
         <img src="images/lapierre-zesty.svg" alt="Illustration du VTT Lapierre Zesty" width="800" height="500">
         <div class="content">
           <h2>Lapierre Zesty</h2>
-          <p>All-mountain polyvalent pour les sentiers techniques.</p>
+          <p>Le Zesty est un VTT all-mountain polyvalent. Il convient aux sorties régulières comme aux itinéraires variés, grâce à son équilibre entre efficacité en montée, maniabilité et confort en descente.</p>
           <a href="https://www.lapierrebikes.com/en-int/collections/zesty" target="_blank" rel="noopener noreferrer">Voir Lapierre Zesty ↗</a>
         </div>
       </article>
@@ -46,7 +46,7 @@
         <img src="images/canyon.svg" alt="Illustration du VTT Canyon Spectral" width="800" height="500">
         <div class="content">
           <h2>Canyon Spectral</h2>
-          <p>Trail et enduro avec une géométrie moderne.</p>
+          <p>Le Spectral est un VTT de trail polyvalent orienté vers le plaisir de pilotage. Sa géométrie moderne et son débattement permettent d'aborder aussi bien les virages rapides que les descentes techniques.</p>
           <a href="https://www.canyon.com/en-us/mountain-bikes/trail-bikes/spectral/" target="_blank" rel="noopener noreferrer">Voir Canyon Spectral ↗</a>
         </div>
       </article>
@@ -54,7 +54,7 @@
         <img src="images/canyon-neuron.svg" alt="Illustration du VTT Canyon Neuron" width="800" height="500">
         <div class="content">
           <h2>Canyon Neuron</h2>
-          <p>VTT trail léger conçu pour les longues sorties.</p>
+          <p>Le Neuron est un VTT trail léger destiné aux longues sorties. Il recherche l'efficacité sur les montées tout en offrant assez de suspension pour rester agréable sur les terrains accidentés.</p>
           <a href="https://www.canyon.com/en-us/mountain-bikes/trail-bikes/neuron/" target="_blank" rel="noopener noreferrer">Voir Canyon Neuron ↗</a>
         </div>
       </article>
