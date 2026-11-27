@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VTT Lapierre &amp; Canyon</title>
+  <style>
+    :root { color-scheme: dark; --bg:#101318; --card:#1b2027; --text:#f7f7f8; --muted:#b5bbc5; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); }
+    main { width:min(1100px,calc(100% - 32px)); margin:auto; padding:48px 0; }
+    h1 { margin:0 0 8px; font-size:clamp(2rem,6vw,4rem); }
+    .intro { margin:0 0 32px; color:var(--muted); }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; }
+    article { overflow:hidden; border-radius:18px; background:var(--card); border:1px solid #303742; }
+    article img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; background:#e7eaee; }
+    .content { padding:20px; }
+    h2 { margin:0 0 8px; }
+    p { color:var(--muted); }
+    a { display:inline-block; margin-top:8px; color:#64b5f6; font-weight:700; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>VTT Tout-Terrain</h1>
+    <p class="intro">Une sélection visuelle inspirée des univers Lapierre et Canyon.</p>
+    <section class="gallery" aria-label="Galerie de VTT">
+      <article>
+        <img src="images/lapierre.svg" alt="Illustration stylisée d'un VTT Lapierre">
+        <div class="content">
+          <h2>Lapierre</h2>
+          <p>Spicy, Zesty, XR et les autres modèles de la gamme montagne.</p>
+          <a href="https://www.lapierrebikes.com/en-int/collections/mountain-bikes" target="_blank" rel="noopener noreferrer">Voir les VTT Lapierre ↗</a>
+        </div>
+      </article>
+      <article>
+        <img src="images/canyon.svg" alt="Illustration stylisée d'un VTT Canyon">
+        <div class="content">
+          <h2>Canyon</h2>
+          <p>Neuron, Spectral, Strive et des machines pour tous les terrains.</p>
+          <a href="https://www.canyon.com/en-us/mountain-bikes/" target="_blank" rel="noopener noreferrer">Voir les VTT Canyon ↗</a>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
